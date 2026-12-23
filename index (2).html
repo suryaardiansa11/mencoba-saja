@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ada surat buat kamu</title>
+<meta name="claude:search" content="Kartu ucapan interaktif berbahasa Indonesia untuk gebetan. Buka amplopnya, colek beruang yang mengantuk dan anak ayam kuning, lalu pilih balasan. Bergaya ilustrasi lembut di kertas krem.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,600&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px; background: #e6dccb; color: #4a3226; font-family: Fraunces, Georgia, serif; overflow-x: hidden; }
+  [hidden] { display: none !important; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  button:focus-visible, [role="button"]:focus-visible { outline: 3px solid #b4533f; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+
+<!-- ===== 1. AMPLOP ===== -->
+<style>
+  #envelope { background: none; border: 0; padding: 0; text-align: center; }
+  #envelope svg { width: min(300px, 80vw); height: auto; animation: float 2.8s ease-in-out infinite; }
+  #envelope span { display: block; margin-top: 18px; font: 700 30px Caveat, cursive; }
+  @keyframes float { 50% { transform: translateY(-10px) rotate(-2deg); } }
+</style>
+<button id="envelope" type="button">
+  <svg viewBox="0 0 300 200" aria-hidden="true" stroke="#4a3226" stroke-width="3" stroke-linejoin="round">
+    <rect x="10" y="20" width="280" height="170" rx="16" fill="#fbf6ea"/>
+    <path d="M14 30 L150 125 L286 30" fill="none"/>
+    <path d="M14 184 L112 105 M286 184 L188 105" fill="none"/>
+    <path d="M150 148 C118 128 112 112 122 101 C132 91 146 94 150 106 C154 94 168 91 178 101 C188 112 182 128 150 148 Z" fill="#e8786a"/>
+  </svg>
+  <span>Ada surat buat kamu. Buka ya?</span>
+</button>
+
+<!-- ===== 2. KARTU ===== -->
+<style>
+  #card { width: min(520px, 100%); background: #fbf6ea; border-radius: 28px; padding: 32px 20px 28px; text-align: center; box-shadow: 0 18px 50px rgba(90,66,40,.2); animation: rise .7s cubic-bezier(.2,1.3,.4,1); }
+  @keyframes rise { from { opacity: 0; transform: translateY(40px) scale(.94); } }
+  h1 { margin: 0; font-size: clamp(28px, 7.5vw, 40px); line-height: 1.15; }
+  .art { width: 100%; height: auto; display: block; overflow: visible; }
+  .tap { cursor: pointer; }
+  .sub { margin: 4px 0 0; font: 500 clamp(26px, 7vw, 32px)/1.15 Caveat, cursive; color: #6b4a3a; }
+  .hint { margin: 14px 0 0; font: 500 22px Caveat, cursive; color: #7a5f4f; min-height: 26px; }
+  .stack { transform-origin: 360px 270px; animation: sway 3s ease-in-out infinite; }
+  .stack.wobble { animation: wobble .8s ease; }
+  .zzz text { animation: zzz 2.4s ease-in-out infinite; }
+  .zzz text:nth-child(2) { animation-delay: .4s; }
+  .zzz text:nth-child(3) { animation-delay: .8s; }
+  .chick.hop { animation: hop .5s ease; }
+  @keyframes sway { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+  @keyframes wobble { 25% { transform: rotate(-12deg); } 55% { transform: rotate(10deg); } 80% { transform: rotate(-4deg); } }
+  @keyframes zzz { 0%,100% { opacity: .25; } 50% { opacity: 1; transform: translateY(-8px); } }
+  @keyframes hop { 40% { transform: translateY(-34px); } }
+</style>
+<main id="card" hidden>
+  <h1>Nggak niat ngegombal,<br>cuma...</h1>
+
+  <svg class="art" viewBox="80 70 760 600" stroke="#4a3226" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="450" cy="651" rx="325" ry="20" fill="#eadfc8" stroke="none"/>
+
+    <g id="bear" class="tap" role="button" tabindex="0" aria-label="Colek beruangnya">
+      <circle cx="262" cy="292" r="46" fill="#c58f62"/><circle cx="262" cy="294" r="23" fill="#eab99a" stroke="none"/>
+      <circle cx="458" cy="292" r="46" fill="#c58f62"/><circle cx="458" cy="294" r="23" fill="#eab99a" stroke="none"/>
+      <path d="M262 455 C222 500 205 570 225 615 C255 665 465 665 495 615 C515 570 498 500 458 455 Z" fill="#c58f62"/>
+      <ellipse cx="360" cy="565" rx="80" ry="68" fill="#efd9b8" stroke="none"/>
+      <path d="M258 478 C215 485 178 515 170 550 C168 578 200 586 220 566 C235 548 255 535 282 528" fill="#c58f62"/>
+      <path d="M462 478 C505 485 540 510 550 545 C553 574 522 583 501 563 C486 546 465 535 438 528" fill="#c58f62"/>
+      <ellipse cx="270" cy="632" rx="58" ry="37" fill="#c58f62"/><ellipse cx="270" cy="636" rx="29" ry="20" fill="#eab99a" stroke="none"/>
+      <ellipse cx="450" cy="632" rx="58" ry="37" fill="#c58f62"/><ellipse cx="450" cy="636" rx="29" ry="20" fill="#eab99a" stroke="none"/>
+      <ellipse cx="360" cy="385" rx="132" ry="118" fill="#c58f62"/>
+      <ellipse cx="360" cy="432" rx="60" ry="45" fill="#f3e1c2"/>
+      <path d="M346 412 Q360 405 374 412 Q371 425 360 428 Q349 425 346 412 Z" fill="#4a3226"/>
+      <path d="M360 428 L360 440 M346 447 Q353 454 360 441 Q367 454 374 447" fill="none"/>
+      <path id="sleepEyes" d="M286 392 Q306 410 326 392 M394 392 Q414 410 434 392" fill="none" stroke-width="5"/>
+      <g id="openEyes" style="display:none" stroke="none">
+        <circle cx="308" cy="394" r="13" fill="#4a3226"/><circle cx="313" cy="389" r="4" fill="#fff"/>
+        <circle cx="412" cy="394" r="13" fill="#4a3226"/><circle cx="417" cy="389" r="4" fill="#fff"/>
+      </g>
+      <ellipse cx="272" cy="434" rx="24" ry="14" fill="#ee9d8b" stroke="none" opacity=".75"/>
+      <ellipse cx="448" cy="434" rx="24" ry="14" fill="#ee9d8b" stroke="none" opacity=".75"/>
+      <g class="stack" id="stack">
+        <ellipse cx="360" cy="270" rx="125" ry="20" fill="#a9c1c4"/>
+        <rect x="260" y="230" width="200" height="38" rx="19" fill="#e9ae5b"/>
+        <rect x="270" y="192" width="188" height="38" rx="19" fill="#dd9a48"/>
+        <rect x="258" y="154" width="196" height="38" rx="19" fill="#e9ae5b"/>
+        <rect x="272" y="116" width="178" height="38" rx="19" fill="#dd9a48"/>
+        <path d="M280 128 C300 108 420 108 442 128 C448 146 428 146 424 138 C416 130 412 140 412 160 C412 176 392 176 392 160 C392 134 370 138 340 140 C326 140 328 188 312 188 C296 188 306 140 290 138 C280 138 274 136 280 128 Z" fill="#a9622f"/>
+        <path d="M335 100 L388 96 L394 122 L340 127 Z" fill="#fbe08a"/>
+      </g>
+    </g>
+
+    <g id="zzz" class="zzz" fill="#8a7466" stroke="none" font-family="Caveat, cursive" font-weight="700">
+      <text x="175" y="375" font-size="56">z</text><text x="135" y="315" font-size="44">z</text><text x="105" y="265" font-size="34">z</text>
+    </g>
+
+    <g id="chick" class="chick tap" role="button" tabindex="0" aria-label="Colek anak ayamnya">
+      <path d="M676 522 L676 420" fill="none" stroke="#a9744a" stroke-width="12"/>
+      <g transform="translate(24 0) rotate(5 652 370)">
+        <rect x="572" y="312" width="164" height="115" rx="14" fill="#fffdf6"/>
+        <path id="heart" d="M654 400 C620 378 612 362 619 349 C627 335 647 337 654 353 C661 337 681 335 689 349 C696 362 688 378 654 400 Z" fill="#e8786a"/>
+        <text id="sign" x="654" y="383" text-anchor="middle" font-family="Caveat, cursive" font-weight="700" font-size="42" fill="#4a3226" stroke="none"></text>
+      </g>
+      <path d="M600 640 l-14 14 m14 -14 l2 17 m-2 -17 l16 12 M672 640 l-14 12 m14 -12 l0 17 m0 -17 l16 13" fill="none" stroke="#d98a35" stroke-width="6"/>
+      <ellipse cx="636" cy="574" rx="78" ry="73" fill="#f8d65c"/>
+      <path d="M625 503 Q618 482 604 479 M636 501 Q640 478 654 473" fill="none"/>
+      <path d="M567 570 C537 574 532 602 548 612 C566 618 584 602 590 586" fill="#f2c643"/>
+      <path d="M696 545 C724 525 700 490 668 492 C650 498 648 515 662 522 C678 528 690 535 696 545 Z" fill="#f2c643"/>
+      <circle cx="607" cy="555" r="6" fill="#4a3226"/><circle cx="652" cy="555" r="6" fill="#4a3226"/>
+      <path d="M617 568 L642 568 L630 586 Z" fill="#ec9a3f"/>
+      <ellipse cx="589" cy="575" rx="13" ry="8" fill="#ee9d8b" stroke="none" opacity=".8"/>
+      <ellipse cx="672" cy="575" rx="13" ry="8" fill="#ee9d8b" stroke="none" opacity=".8"/>
+    </g>
+    <path d="M90 650 Q300 658 450 652 T815 650" fill="none" stroke-width="2"/>
+  </svg>
+
+  <p class="sub">...kamu emang sering bikin kepikiran<br>tanpa permisi.</p>
+  <p class="hint" id="hint" aria-live="polite">Coba colek beruang atau ayamnya</p>
+
+  <!-- ===== 3. BALASAN ===== -->
+  <style>
+    .choices { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 16px; }
+    .choices button, #copy { min-height: 46px; padding: 8px 20px; border-radius: 99px; border: 2px solid #4a3226; background: #fffdf6; font-size: 16px; }
+    .choices button:hover, #copy:hover { background: #f8d65c; }
+    #answer { margin-top: 16px; }
+    #answer p { font: 700 26px/1.2 Caveat, cursive; margin: 0 0 10px; user-select: all; }
+  </style>
+  <div class="choices">
+    <button type="button" data-reply="Aku juga sering kepikiran kamu, tahu.">Aku juga, kok</button>
+    <button type="button" data-reply="Boleh dipikirin terus, asal traktir pancake.">Traktir pancake dulu</button>
+  </div>
+  <div id="answer" hidden>
+    <p id="reply"></p>
+    <button type="button" id="copy">Salin, terus kirim ke aku</button>
+  </div>
+</main>
+
+<style>
+  .love { position: fixed; pointer-events: none; font-size: 26px; color: #e8786a; animation: fly 1.6s ease-out forwards; }
+  @keyframes fly { to { transform: translate(var(--x), -180px) rotate(var(--r)); opacity: 0; } }
+</style>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+  // Ganti tulisan-tulisan ini sesukamu
+  const SIGNS = ['', 'hai :)', 'kangen', 'jajan yuk'];
+  const BEAR_LINES = ['Hah? Oh... kamu. Pantesan kebangun.', 'Sstt, lagi mimpiin kamu tadi.'];
+
+  function hearts(x, y, n) {
+    if (calm.matches) return;
+    for (let i = 0; i < n; i++) {
+      const h = document.createElement('span');
+      h.className = 'love';
+      h.textContent = '\u2665';
+      h.style.left = x + 'px';
+      h.style.top = y + 'px';
+      h.style.setProperty('--x', (Math.random() * 200 - 100) + 'px');
+      h.style.setProperty('--r', (Math.random() * 80 - 40) + 'deg');
+      h.style.animationDelay = (Math.random() * 0.4) + 's';
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 2200);
+    }
+  }
+  const middle = (el) => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 3]; };
+  const restart = (el, cls) => { el.classList.remove(cls); void el.getBoundingClientRect(); el.classList.add(cls); };
+
+  function onTap(el, fn) {
+    el.addEventListener('click', fn);
+    el.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); }
+    });
+  }
+
+  $('envelope').addEventListener('click', () => {
+    hearts(innerWidth / 2, innerHeight / 2, 18);
+    $('envelope').hidden = true;
+    $('card').hidden = false;
+  });
+
+  let bearCount = 0, sleepTimer;
+  onTap($('bear'), () => {
+    $('sleepEyes').style.display = 'none';
+    $('openEyes').style.display = '';
+    $('zzz').style.display = 'none';
+    $('hint').textContent = BEAR_LINES[bearCount++ % BEAR_LINES.length];
+    restart($('stack'), 'wobble');
+    hearts(...middle($('bear')), 8);
+    clearTimeout(sleepTimer);
+    sleepTimer = setTimeout(() => {
+      $('sleepEyes').style.display = '';
+      $('openEyes').style.display = 'none';
+      $('zzz').style.display = '';
+    }, 3000);
+  });
+
+  let signIndex = 0;
+  onTap($('chick'), () => {
+    signIndex = (signIndex + 1) % SIGNS.length;
+    $('sign').textContent = SIGNS[signIndex];
+    $('heart').style.display = SIGNS[signIndex] ? 'none' : '';
+    restart($('chick'), 'hop');
+    hearts(...middle($('chick')), 5);
+  });
+
+  document.querySelectorAll('[data-reply]').forEach((b) => b.addEventListener('click', () => {
+    $('reply').textContent = b.dataset.reply;
+    $('answer').hidden = false;
+    $('copy').textContent = 'Salin, terus kirim ke aku';
+    hearts(...middle(b), 16);
+    $('answer').scrollIntoView({ block: 'nearest' });
+  }));
+
+  $('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText($('reply').textContent);
+      $('copy').textContent = 'Tersalin! Tinggal kirim';
+    } catch {
+      $('copy').textContent = 'Tekan lama teks di atas untuk menyalin';
+    }
+  });
+</script>
+</body>
+</html>
